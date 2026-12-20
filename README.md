@@ -31,9 +31,8 @@
 <details>
 <summary><b>✅ To-Do</b> (click to expand)</summary>
 
-- [ ] Add Baseline SpecGuard
-- [ ] Add Full SpecGuard
-- [ ] Add Model Weight
+- [x] Uploaded [SpecGuard Demo](https://huggingface.co/spaces/inzi69/SpecGuard) to Hugging Face Spaces.
+
 
 </details>
 
