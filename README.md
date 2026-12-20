@@ -28,8 +28,8 @@
 ![](https://raw.githubusercontent.com/tanvirnwu/SpecGuard_ICCV_2025/refs/heads/main/assets/SpecGuard.jpg)
 
 
-<details>
-<summary><b>✅ To-Do</b> (click to expand)</summary>
+<!-- <details>
+<summary><b>✅ To-Do</b> (click to expand)</summary> -->
 
 - [x] Uploaded [SpecGuard Demo](https://huggingface.co/spaces/inzi69/SpecGuard) to Hugging Face Spaces.
 
